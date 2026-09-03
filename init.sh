@@ -1,0 +1,2 @@
+docker cp activecitizen_initial.sql pg-active-citizen:/tmp/activecitizen_initial.sql
+docker exec pg-active-citizen psql -U activecitizen -d activecitizen -v ON_ERROR_STOP=1 -f /tmp/activecitizen_initial.sql
